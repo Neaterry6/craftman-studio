@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0b">
+<title>Services — Craftman Studio</title>
+<style>
+:root{
+  --bg:#0a0a0b; --surface:#131315; --surface-2:#1b1b1f; --border:#26262c;
+  --text:#f4f4f5; --muted:#9a9aa3; --accent:#e8b04b; --accent-soft:rgba(232,176,75,.1);
+  --radius:14px; --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{min-height:100dvh;background:var(--bg);color:var(--text);font:16px/1.55 var(--font);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+
+.nav{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:980px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:700;font-size:18px;letter-spacing:-.03em;color:var(--text);text-transform:uppercase}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:24px}
+.nav-links a{font-size:14px;font-weight:500;color:var(--muted);transition:color .15s}
+.nav-links a:hover{color:var(--text)}
+.nav-links a.active{color:var(--accent)}
+.nav-cta{background:var(--accent);color:#0a0a0b;font-weight:600;font-size:13px;padding:8px 16px;border-radius:8px}
+
+.page-header{padding:60px 0 40px;border-bottom:1px solid var(--border)}
+.page-header h1{font-size:clamp(2rem,4.5vw,3rem);font-weight:700;letter-spacing:-.03em;margin-bottom:12px}
+.page-header p{color:var(--muted);max-width:480px}
+
+.section{padding:56px 0;border-bottom:1px solid var(--border)}
+.section:last-of-type{border-bottom:none}
+.section-label{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.section-title{font-size:1.75rem;font-weight:700;letter-spacing:-.03em;margin-bottom:24px}
+
+.service-row{display:grid;grid-template-columns:60px 1fr auto;gap:20px;align-items:start;padding:24px 0;border-bottom:1px solid var(--border)}
+.service-row:last-child{border-bottom:none}
+.service-num{font-size:14px;font-weight:700;color:var(--accent);background:var(--accent-soft);width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.service-row h3{font-size:18px;font-weight:600;margin-bottom:6px}
+.service-row p{font-size:14px;color:var(--muted);max-width:480px}
+.service-price{font-size:14px;font-weight:600;color:var(--accent);white-space:nowrap}
+
+.cta-band{background:linear-gradient(135deg,var(--surface-2),var(--surface));border:1px solid var(--border);border-radius:var(--radius);padding:40px;text-align:center;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:12px 22px;border-radius:10px}
+.btn-primary{background:var(--accent);color:#0a0a0b}
+
+footer{padding:40px 0;color:var(--muted);font-size:13px}
+@media(max-width:768px){.nav-links{display:none}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">CRAFTMAN<span>STUDIO</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Studio</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="about.html">Team</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="nav-cta" href="booking.html">Book a Session</a>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <h1>Services</h1>
+    <p>Everything you need to go from raw take to finished release, all under one roof.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-label">Full list</div>
+    <div class="section-title">What we offer</div>
+
+    <div class="service-row">
+      <div class="service-num">01</div>
+      <div><h3>Recording Sessions</h3><p>Full studio access for vocal, instrumental or live band recording. Includes engineer, mic selection and session notes.</p></div>
+      <div class="service-price">From ₦20k/hr</div>
+    </div>
+
+    <div class="service-row">
+      <div class="service-num">02</div>
+      <div><h3>Beat Production</h3><p>Custom production from scratch or refinement of your own. Includes stems, tempo mapping and arrangement notes.</p></div>
+      <div class="service-price">From ₦50k</div>
+    </div>
+
+    <div class="service-row">
+      <div class="service-num">03</div>
+      <div><h3>Mixing</h3><p>Full mix on a calibrated 5.1 control room. Analog outboard for warmth, digital for precision. 3 revisions included.</p></div>
+      <div class="service-price">From ₦80k</div>
+    </div>
+
+    <div class="service-row">
+      <div class="service-num">04</div>
+      <div><h3>Mastering</h3><p>Final loudness and tonal balance for streaming platforms. Delivered as 16-bit WAV and MP3 in 48 hours.</p></div>
+      <div class="service-price">From ₦40k</div>
+    </div>
+
+    <div class="service-row">
+      <div class="service-num">05</div>
+      <div><h3>Podcast Production</h3><p>Multi-mic recording, editing, noise removal, level matching and show notes. Up to 4 hours raw per episode.</p></div>
+      <div class="service-price">From ₦30k/ep</div>
+    </div>
+
+    <div class="service-row">
+      <div class="service-num">06</div>
+      <div><h3>Photography</h3><p>Artist portraits, album art and BTS shoots. Package includes 20 retouched images and usage rights.</p></div>
+      <div class="service-price">From ₦60k</div>
+    </div>
+
+    <div class="service-row">
+      <div class="service-num">07</div>
+      <div><h3>Event & Private Hire</h3><p>Book the full space for launches, listening sessions or private events. Up to 30 people, AV setup included.</p></div>
+      <div class="service-price">From ₦150k</div>
+    </div>
+
+    <div class="service-row">
+      <div class="service-num">08</div>
+      <div><h3>Full Project Package</h3><p>Recording, mixing, mastering and distribution for a complete album or EP. Dedicated producer and engineer throughout.</p></div>
+      <div class="service-price">From ₦500k</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:12px">Not sure which one you need?</h2>
+      <p style="color:var(--muted);font-size:14px;margin-bottom:20px">Tell us what you're making and we'll point you to the right package.</p>
+      <a class="btn btn-primary" href="booking.html">Start a Booking</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="width:100%">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <span>© 2026 Craftman Studio</span>
+      <div style="display:flex;gap:20px">
+        <a href="index.html">Home</a>
+        <a href="about.html">Team</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
