@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0a0b">
 <title>Gallery — Craftman Studio</title>
-<meta property="og:image" content="https://raw.githubusercontent.com/Neaterry6/craftman-studio/main/og/craftman-studio.png">
+<meta property="og:image" content="https://craftman-studio.vercel.app/og/craftman-studio.webp">
 <style>
 :root{
-  --bg:#0a0a0b; --surface:#131315; --surface-2:#1b1b1f; --border:#26262c;
-  --text:#f4f4f5; --muted:#9a9aa3; --accent:#e8b04b; --accent-soft:rgba(232,176,75,.1);
+  --bg:#050505; --surface:rgba(255,255,255,.05); --surface-2:rgba(255,255,255,.08); --border:rgba(255,255,255,.1);
+  --text:#f4f4f5; --muted:#9a9aa3; --accent:#f4f4f5; --accent-soft:rgba(244,244,245,.08);
   --radius:14px; --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0}
@@ -18,7 +18,7 @@ body{min-height:100dvh;background:var(--bg);color:var(--text);font:16px/1.55 var
 a{color:var(--accent);text-decoration:none}
 .wrap{max-width:980px;margin:0 auto;padding:0 20px}
 
-.nav{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.nav{position:sticky;top:0;z-index:50;background:rgba(5,5,5,.55);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.08)}
 .nav-inner{max-width:980px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{font-weight:700;font-size:18px;letter-spacing:-.03em;color:var(--text);text-transform:uppercase}
 .logo span{color:var(--accent)}
@@ -26,7 +26,7 @@ a{color:var(--accent);text-decoration:none}
 .nav-links a{font-size:14px;font-weight:500;color:var(--muted);transition:color .15s}
 .nav-links a:hover{color:var(--text)}
 .nav-links a.active{color:var(--accent)}
-.nav-cta{background:var(--accent);color:#0a0a0b;font-weight:600;font-size:13px;padding:8px 16px;border-radius:8px}
+.nav-cta{font-weight:600;background:var(--accent);color:#0a0a0b;font-size:13px;padding:8px 16px;border-radius:8px}
 .nav-cta:hover{filter:brightness(1.1)}
 
 .page-hero{padding:56px 0 32px;border-bottom:1px solid var(--border)}
@@ -57,11 +57,11 @@ a{color:var(--accent);text-decoration:none}
 .lb-close{position:absolute;top:20px;right:24px;background:var(--surface-2);border:1px solid var(--border);color:var(--text);width:40px;height:40px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .lb-close:hover{border-color:var(--accent);color:var(--accent)}
 
-.cta-band{background:linear-gradient(135deg,var(--surface-2),var(--surface));border:1px solid var(--border);border-radius:var(--radius);padding:48px;text-align:center;margin-bottom:48px}
+.cta-band{background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.04));border:1px solid var(--border);border-radius:var(--radius);padding:48px;text-align:center;margin-bottom:48px}
 .cta-band h2{font-size:clamp(1.5rem,3.5vw,2rem);font-weight:700;margin-bottom:12px}
 .cta-band p{color:var(--muted);max-width:400px;margin:0 auto 24px}
 .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:12px 22px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:all .15s}
-.btn-primary{background:var(--accent);color:#0a0a0b}
+.btn-primary{background:rgba(255,255,255,.95);color:#0a0a0b}
 .btn-primary:hover{filter:brightness(1.1);transform:translateY(-1px)}
 
 footer{padding:40px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
@@ -76,7 +76,7 @@ footer a{color:var(--muted);font-size:13px}
 
 <header class="nav">
   <div class="nav-inner">
-    <a class="logo" href="index.html">CRAFTMAN<span>STUDIO</span></a>
+    <a class="logo" href="index.html"><img src="public/logo.svg" alt="Craftsman Media and Entertainment Hub" style="height:34px;width:auto"></a>
     <nav class="nav-links">
       <a href="index.html">Studio</a>
       <a href="services.html">Services</a>
@@ -109,42 +109,42 @@ footer a{color:var(--muted);font-size:13px}
   <div class="gallery" id="gallery">
     <div class="g-item" data-tag="recording">
       <span class="g-tag">Recording</span>
-      <img src="img/studio-console.png" alt="Mixing console session">
+      <img loading="lazy" src="img/studio-console.webp" alt="Mixing console session">
       <div class="g-cap"><h4>Console Work</h4><p>Live tracking through the main room.</p></div>
     </div>
     <div class="g-item" data-tag="recording">
       <span class="g-tag">Recording</span>
-      <img src="img/vocal-booth.png" alt="Vocal booth session">
+      <img loading="lazy" src="img/vocal-booth.webp" alt="Vocal booth session">
       <div class="g-cap"><h4>Vocal Booth</h4><p>Clean capture in the treated isolation booth.</p></div>
     </div>
     <div class="g-item" data-tag="photoshoot">
       <span class="g-tag">Photo Shoot</span>
-      <img src="img/photoshoot.png" alt="Studio photoshoot">
+      <img loading="lazy" src="img/photoshoot.webp" alt="Studio photoshoot">
       <div class="g-cap"><h4>Artist Shoot</h4><p>Editorial portraits and promo images.</p></div>
     </div>
     <div class="g-item" data-tag="photoshoot">
       <span class="g-tag">Photo Shoot</span>
-      <img src="img/album-set.png" alt="Album artwork set">
+      <img loading="lazy" src="img/album-set.webp" alt="Album artwork set">
       <div class="g-cap"><h4>Album Set</h4><p>Styled artwork and behind-the-scenes frames.</p></div>
     </div>
     <div class="g-item" data-tag="production">
       <span class="g-tag">Production</span>
-      <img src="img/production.png" alt="Production session">
+      <img loading="lazy" src="img/production.webp" alt="Production session">
       <div class="g-cap"><h4>Production</h4><p>Beats, arrangement and final polish.</p></div>
     </div>
     <div class="g-item" data-tag="recording">
       <span class="g-tag">Recording</span>
-      <img src="img/podcast.png" alt="Podcast recording">
+      <img loading="lazy" src="img/podcast.webp" alt="Podcast recording">
       <div class="g-cap"><h4>Podcast Room</h4><p>Multi-host capture for shows and interviews.</p></div>
     </div>
     <div class="g-item" data-tag="production">
       <span class="g-tag">Production</span>
-      <img src="img/faders.png" alt="Faders and VU meters">
+      <img loading="lazy" src="img/faders.webp" alt="Faders and VU meters">
       <div class="g-cap"><h4>On the Boards</h4><p>Where the mix finally comes together.</p></div>
     </div>
     <div class="g-item" data-tag="events">
       <span class="g-tag">Events</span>
-      <img src="img/vinyl-lathe.png" alt="Vinyl pressing lab">
+      <img loading="lazy" src="img/vinyl-lathe.webp" alt="Vinyl pressing lab">
       <div class="g-cap"><h4>Pressing Lab</h4><p>From master to physical vinyl.</p></div>
     </div>
   </div>
